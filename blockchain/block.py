@@ -65,22 +65,3 @@ class Block:
                 return
 
             self.nonce += 1
-
-
-if __name__ == "__main__":
-    prev_hash = b"\x00" * 32
-    payload_hash = b"\x11" * 32
-
-    block = Block(
-        index=1,
-        prev_hash=prev_hash,
-        timestamp=123456,
-        difficulty=16,
-        nonce=0,
-        payload_hash=payload_hash,
-    )
-
-    # mined = block.mine()
-    # print(block.meets_target())
-    # print(block.header_hash())
-    block.timestamp = 999
